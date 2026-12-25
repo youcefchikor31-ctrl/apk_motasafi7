@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ChikorBrowser" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#E50914</item>
+        <item name="android:windowBackground">#0F0F0F</item>
+        <item name="android:statusBarColor">#0F0F0F</item>
+    </style>
+</resources>
